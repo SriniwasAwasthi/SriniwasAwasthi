@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://github.com/SriniwasAwasthi">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=3rd+Year+CS+%26+Software+Engineering+Student;Full-Stack+%26+AI+Systems+Architect;Passionate+about+Python%2C+Java%2C+C%2B%2B%2C+Next.js+%26+AI+Agents" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=3rd+Year+CS+%26+Software+Engineering+Student;Full-Stack+%26+AI+Systems+Architect;Passionate+about+Python%2C+Java%2C+Next.js+%26+AI+Agent" alt="Typing SVG" />
   </a>
 </div>
 
